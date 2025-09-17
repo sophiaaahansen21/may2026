@@ -1,0 +1,68 @@
+body {
+    background-color: rgb(195, 161, 255);
+    color:  rgb(253, 255, 208);
+    font-family: cursive;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: rgb(252, 165, 216);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+.top-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+
+.header h1 {
+    font-size: 36px;
+    margin: 10px 0;
+    color:  rgb(255, 93, 177);
+}
+
+.weekdays {
+    display: flex;
+    background-color: rgba(151, 86, 200, 0.2);
+    font-weight: bold;
+}
+
+.weekdays div {
+    flex: 1;
+    padding: 15px 0;
+    text-align: center;
+    border-right: 1px solid rgba(151, 86, 200, 0.3);
+}
+
+.weekdays div {
+    border-right: none;
+}
+
+.days {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.days div {
+    flex: 1 0 calc(100% / 7); 
+    aspect-ratio: 1 / 1;
+    border: 1px solid rgba(151, 86, 200, 0.3);
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.days div:empty {
+    border: none;
+}
